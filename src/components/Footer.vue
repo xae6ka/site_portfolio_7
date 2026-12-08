@@ -5,7 +5,7 @@
     <div class="footer__container">
 
       <!-- MENU -->
-      <div class="footer__column">
+      <div class="footer__column" data-aos="fade-right">
         <h3 class="footer__title">Меню</h3>
 
         <nav class="footer__nav">
@@ -18,21 +18,21 @@
 
 
       <!-- CHANNELS -->
-      <div class="footer__column footer__column--channels">
+      <div class="footer__column footer__column--channels" data-aos="fade-up">
         <h3 class="footer__title">Мои каналы</h3>
 
         <a href="#" target="_blank">
-          @хаебка_room
+          @xae6ka_room
         </a>
 
         <a href="#" target="_blank">
-          @хаебка_room
+          @xae6kaa_room
         </a>
       </div>
 
 
       <!-- CONTACTS -->
-      <div class="footer__column footer__column--contacts">
+      <div class="footer__column footer__column--contacts" data-aos="fade-left">
         <h3 class="footer__title">Контакты</h3>
 
         <a href="tel:+79147940219">
@@ -40,11 +40,11 @@
         </a>
 
         <a href="mailto:хаебка@gmail.com">
-          хаебка@gmail.com
+          xae6kacode@gmail.com
         </a>
 
         <a href="https://t.me/хаебка" target="_blank">
-          tg: @хаебка
+          tg: @xae6ka
         </a>
       </div>
 
@@ -87,7 +87,7 @@
    COLUMNS
 ======================================== */
 
-.footer__column {
+.footer__column, .footer__nav {
   display: flex;
   flex-direction: column;
   align-items: flex-start;

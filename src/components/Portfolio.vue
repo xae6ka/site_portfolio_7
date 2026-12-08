@@ -16,7 +16,7 @@
       </a>
     </div>
 
-    <div class="portfolio__content">
+    <div class="portfolio__content" data-aos="fade-up">
       <h2>Мои работы</h2>
 
       <p>

@@ -2,7 +2,7 @@
 </script>
 
 <template>
-  <header class="header">
+  <header class="header" data-aos="fade-down">
     <div class="header__logo">
       Мамкин Дизайнер
     </div>

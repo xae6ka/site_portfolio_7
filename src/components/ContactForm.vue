@@ -17,11 +17,12 @@ function submitForm() {
 <template>
   <form class="contact-form" @submit.prevent="submitForm">
 
-    <h2>Форма обратной связи</h2>
+    <h2 class="contact-form__title">Форма обратной связи</h2>
 
     <div class="contact-form__fields">
 
       <input
+        class="contact-form__input"
         v-model="form.name"
         type="text"
         placeholder="Имя"
@@ -29,6 +30,7 @@ function submitForm() {
       />
 
       <input
+        class="contact-form__input"
         v-model="form.surname"
         type="text"
         placeholder="Фамилия"
@@ -36,6 +38,7 @@ function submitForm() {
       />
 
       <input
+        class="contact-form__input"
         v-model="form.telegram"
         type="text"
         placeholder="Telegram"
@@ -43,6 +46,7 @@ function submitForm() {
       />
 
       <input
+        class="contact-form__input"
         v-model="form.phone"
         type="tel"
         placeholder="Телефон (необязательно)"
@@ -50,7 +54,7 @@ function submitForm() {
 
     </div>
 
-    <button type="submit">
+    <button class="contact-form__submit" type="submit">
       Отправить
     </button>
 
@@ -78,7 +82,7 @@ function submitForm() {
 /* TITLE */
 
 .contact-form__title {
-  margin-bottom: 45px;
+  margin-bottom: 40px;
 
   font-family: var(--font-main);
   font-size: 22px;
@@ -96,11 +100,11 @@ function submitForm() {
   gap: 42px;
 }
 
-.contact-form__field {
+.contact-form__fields {
   width: 100%;
 }
 
-.contact-form__field input {
+.contact-form__fields input {
   width: 100%;
   padding: 8px 3px;
 
@@ -118,12 +122,12 @@ function submitForm() {
   transition: border-color 0.3s ease;
 }
 
-.contact-form__field input::placeholder {
+.contact-form__fields input::placeholder {
   color: #777;
   opacity: 1;
 }
 
-.contact-form__field input:focus {
+.contact-form__fields input:focus {
   border-color: var(--color-white);
 }
 

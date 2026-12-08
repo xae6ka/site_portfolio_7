@@ -9,13 +9,13 @@
         DEZIGN
       </h1>
 
-      <p class="hero__subtitle">
+      <p class="hero__subtitle" data-aos="fade-right">
         особый взгляд<br />
         на дизайн
       </p>
 
-      <p class="hero__author">
-        by @хаебка
+      <p class="hero__author" data-aos="fade-left">
+        by @xae6ka
       </p>
 
       <img
@@ -24,16 +24,14 @@
         class="hero__portrait"
       />
 
-      <div class="hero__description">
+      <div class="hero__description" data-aos="fade-right">
         Лабораторная работа №7<br />
         Основы цифровой грамотности
       </div>
 
-      <a href="#contacts" class="hero__button">
+      <a href="#contacts" class="hero__button" data-aos="fade-left">
         заказать <span>→</span>
       </a>
-
-      <div class="hero__line"></div>
     </div>
 
   </section>
@@ -243,9 +241,7 @@
 
   color: var(--color-white);
 
-  transition:
-    background 0.3s ease,
-    color 0.3s ease;
+
 
   z-index: 5;
 }
@@ -255,6 +251,7 @@
 }
 
 .hero__button:hover {
+  transition: all 0.5s ease;
   background: var(--color-white);
   color: var(--color-black);
 }

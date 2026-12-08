@@ -27,9 +27,9 @@ const stats = [
     <div class="about__corner about__corner--bl"></div>
     <div class="about__corner about__corner--br"></div>
 
-    <h2 class="about__title">Обо Мне</h2>
+    <h2 class="about__title" data-aos="fade-right">Обо Мне</h2>
 
-    <div class="about__stats">
+    <div class="about__stats" data-aos="fade-up">
       <div
         v-for="item in stats"
         :key="item.value"

@@ -2,25 +2,27 @@
 <template>
   <section id="contacts" class="contacts">
 
-    <div class="contacts__info">
+    <div class="contacts__info" data-aos="fade-right">
 
-      <h2>Мои контакты</h2>
+      <div class="contacts__item">
+        <h2>Мои контакты</h2>
 
-      <p class="contacts__description">
-        Ниже представлены контакты для связи.
-        Сразу отвечу на несколько вопросов.
-        Писать можно не только с целью узнать
-        стоимость реального проекта.
+        <p class="contacts__description">
+          Ниже представлены контакты для связи.
+          Сразу отвечу на несколько вопросов.
+          Писать можно не только с целью узнать
+          стоимость реального проекта.
 
-        Я создаю проекты без конкретного ТЗ.
-        Сроки для создания постера/афиши около
-        1-3 дней (зависит от технического задания).
-      </p>
+          Я создаю проекты без конкретного ТЗ.
+          Сроки для создания постера/афиши около
+          1-3 дней (зависит от технического задания).
+        </p>
+      </div>
 
       <div class="contacts__item">
         <h3>Telegram</h3>
-        <a href="https://t.me/хаебка">
-          @хаебка
+        <a href="https://t.me/xae6ka">
+          @xae6ka
         </a>
       </div>
 
@@ -33,7 +35,7 @@
 
     </div>
 
-    <ContactForm />
+    <ContactForm data-aos="fade-left" />
 
   </section>
 </template>
@@ -69,9 +71,11 @@ import ContactForm from './ContactForm.vue'
 
 .contacts__info {
   display: flex;
+  justify-content: space-around;
   flex-direction: column;
 
   max-width: 430px;
+  height: 320px;
   margin-left: auto;
 }
 
@@ -118,6 +122,8 @@ import ContactForm from './ContactForm.vue'
   gap: 5px;
   text-align: center;
 }
+
+
 
 .contacts__item h3 {
   font-family: var(--font-main);

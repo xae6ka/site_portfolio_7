@@ -1,7 +1,7 @@
 {
   "name": "site_portfolio_7",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "aos": "^2.3.4",
     "vue": "^3.5.46"
   },
   "devDependencies": {
