@@ -39,15 +39,6 @@
 
 
 <style scoped>
-
-@font-face {
-  font-family: 'TD Mars', sans-serif;
-  src: url('../assets/Fonts/TD Mars.otf') format('opentype');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
 /* ========================================
    HERO — MAIN SECTION
 ======================================== */
